@@ -2,11 +2,11 @@
 
 A Claude skill that goes through your Canvas courses in Chrome, lists every deadline, flags announcements, and downloads your lecture files sorted by course. The first scan of a course downloads everything; after that it only picks up new files.
 
-Built for the Claude Builder Club at UCC "Studying with Claude" workshop.
+Works with any school or university that uses Canvas.
 
 ## What it does
 
-- Asks which modules you want scanned (or scans the one you name, e.g. "just IS3329")
+- Asks which courses you want scanned (or scans the one you name, e.g. "just CS101")
 - Checks Modules, Files, Assignments and Announcements in each course
 - Asks once per course before downloading, then names files `Week N – Title`
 - Reports a deadline table for the semester (next 14 days first), what it downloaded, and announcements worth reading
